@@ -1,0 +1,177 @@
+html {
+  background-image: url(../cow.webp);
+  background-size: cover; /* Får billedet til at fylde hele skærmen */
+  background-repeat: no-repeat; /* Undgår gentagelser */
+  background-position: center; /* Centrerer billedet */
+  background-attachment: fixed; /* Holder baggrunden fast når du scroller */
+  margin: 0; /* Fjerner default browser-margin */
+  min-height: 100vh;
+}
+
+header {
+  height: min-content;
+}
+
+.logo img {
+  display: block;
+  margin: 1.5rem;
+  height: 140, px;
+  width: 200px;
+}
+
+#main-disclamer {
+  height: 250px;
+  background-color: var(--color-headline-bg);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 1rem;
+  padding-bottom: 2%;
+  margin-bottom: var(--margin-head-bottom);
+}
+
+#main-disclamer-content {
+  display: flex;
+  column-gap: 1rem;
+}
+
+#main-disclaimer img {
+  display: flex;
+  flex: auto;
+  width: 100%;
+  height: 100%;
+}
+
+main section {
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 30px;
+  font-weight: bolder;
+  color: var(--color-heading);
+  padding-bottom: 10px;
+  margin-top: 80px;
+  margin-left: 80px;
+  line-height: 2rem;
+  text-align: left;
+}
+
+#instruction h1,
+#register h1 {
+  margin: 0;
+  padding: 15px;
+  background-color: #c9484a;
+  font-size: var(--font-h2-size);
+  height: 100px;
+  align-items: center;
+  padding-left: 1rem;
+  padding-bottom: 2%;
+}
+
+#instruction p {
+  grid-column: 1/-1;
+  margin-bottom: 20px;
+  font-size: var(--font-h2-size);
+  line-height: 1.5rem;
+}
+
+.sub {
+  font-size: var(--font-sub1-size);
+  font-weight: var(--font-weight-light);
+  color: var(--color-sub);
+  margin-left: 80px;
+  margin-right: 100px;
+}
+
+h2 {
+  font-family: Narrow Bold, sans-serif;
+  background-color: var(--color-h2-bg);
+  font-size: 30px;
+  border-radius: 10px;
+  line-height: 3rem;
+  text-align: left;
+  background-color: var(--color-h2-bg);
+  color: var(--headline-color-inverted);
+  padding: 20px;
+}
+
+h3 {
+  font-size: var(--headline3-size);
+  color: var(--color-text-h3);
+}
+
+main > h1 {
+  width: 100%;
+}
+
+/* NAVIGATION STRUCTURES */
+header > nav {
+  height: 100%;
+  background-image: url("plet.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+nav ul {
+  list-style: none;
+}
+
+a {
+  font-family: Rubik;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f5f5f5;
+}
+
+/* Måske skal du lave en ny regel for logotype-wrapper, når du har lavet din logotype */
+#logotype-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 3.6rem;
+}
+
+#logotype-wrapper > a {
+  outline: none; /* fjerner blå kant */
+  background: none;
+}
+
+/* Global menu */
+header nav li a {
+  margin: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-menu-bg);
+  color: var(--color-menu-text);
+  font-size: var(--followup-text-size);
+  border: var(--color-menu-border) solid 1px;
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+}
+
+/* Pilen efter menu-tekst */
+header > nav li > a:after {
+  content: " \2192";
+}
+
+/* Global menu hover effekt*/
+nav a:hover {
+  background-color: var(--color-hoover-bg);
+  color: var(--color-hoover-text);
+}
+
+nav a:active {
+  background-color: var(--color-link-active);
+  color: var(--color-hoover-text);
+}
+
+/* FOOTER */
+footer a {
+  font-size: 0.7rem;
+}

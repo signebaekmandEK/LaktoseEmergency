@@ -1,0 +1,159 @@
+#webform {
+  background-color: white;
+}
+
+#form-section,
+#form-summary {
+  background-color: var(--color-info-bg);
+}
+#form-summary h2 {
+  line-height: 3rem;
+  text-align: center;
+  background-color: var(--color-h2-bg);
+  color: var(--headline-color-inverted);
+  padding-top: 5px;
+}
+#form-summary h3 {
+  font-size: 0.8rem;
+  line-height: 0.8rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
+}
+#form-summary > *:not(:first-child) {
+  margin: 0 clamp(1rem, 10%, 7rem);
+}
+#form-summary p {
+  font-size: 0.8rem;
+  line-height: 1.3;
+  margin: 0 0 1.2rem 0;
+  padding: 20px;
+  background-color: #ffb2b2;
+  border-radius: 10px;
+}
+
+.article #form-info {
+  padding: 5rem;
+  margin-bottom: 5rem;
+  gap: 5rem;
+}
+
+/******************/
+#form-info {
+  border-radius: 10px;
+  margin-bottom: 0px;
+  padding: 10px;
+}
+#form-info p {
+  padding: 10px;
+  background-color: #ffb2b2;
+  border-radius: 10px;
+}
+
+#webform {
+  background-color: #ffb2b2;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+fieldset {
+  border: 1px solid grey;
+  border-radius: 25px;
+  background-color: white;
+  padding-bottom: 20px;
+  padding: 20px;
+  gap: 20px;
+}
+
+legend {
+  text-wrap: balance;
+  font-size: 18px;
+  padding-top: 30px;
+  padding: 15px;
+
+  font-family: Narrow Bold, sans-serif;
+  color: var(--headline-color-inverted);
+}
+
+.formgroup {
+  display: block;
+  gap: 5px;
+  margin: 5px;
+  padding: 15px;
+}
+
+.instruktion {
+  font-size: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  text-wrap: balance;
+}
+
+/**************************/
+
+input {
+  background-color: whitesmoke;
+  padding: 2px;
+  border: 0.2px light;
+  border-radius: 15px;
+}
+
+input:focus {
+  background-color: whitesmoke;
+}
+
+input:user-invalid {
+  border-color: black;
+  background-color: #dc8687;
+}
+
+input:user-valid {
+  border-color: black;
+  background-color: #86dc9e;
+}
+
+input:user-valid + span::after {
+  content: "Gyldig emailadresse, Tak!";
+  color: rgb(12, 142, 68);
+  font-weight: 900;
+  font-size: 0.7rem;
+}
+
+input:user-invalid + span::after {
+  content: "Indtast en gyldig emailadresse!";
+  color: rgb(142, 2, 2);
+  font-weight: 900;
+  font-size: 0.7rem;
+}
+textarea {
+  background-color: whitesmoke;
+  padding: 2px;
+  border: 0.2px light;
+  border-radius: 15px;
+}
+input #file {
+  background-color: #e1ddbd;
+  padding: 1rem;
+  border: 2px solid #c7b299;
+  border-radius: 10px;
+}
+.buttons {
+  background-color: lightblue;
+}
+
+form {
+  accent-color: lightblue;
+}
+
+button {
+  font-weight: 400;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  width: 100px;
+}
+button#reset {
+  background-color: greylight;
+}
+/**********************************/

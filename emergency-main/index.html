@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/infographic.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <img src="logoalarm.svg" alt="logo">
+        </a>
+      </div>
+
+      <ul class="menu">
+        <li><button id="toggle-btn" class="toggle"></button></li>
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indsend</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+  <section id="main-disclamer">
+    <div id="main-disclamer-content">
+      <div class="grid">
+        <img src="alarm.svg" alt="alarmko">
+      </div>
+
+      <div>
+        <h1>AKUT HJÆLP TIL LAKTOSEINTOLERANCE</h1>
+        <p class="sub"> Der skal tages mange forbehold, når man er laktoseinterolerant. Blandt andet, at undersøge
+          alverdens ingredienslister i
+          supermarkedet, menukort, døje med luft i maven og læse alverdens artikler om emnet.</p>
+      </div>
+    </div>
+  </section>
+  <main>
+    <section id="daily">
+      <article class="daily_card">
+        <img src="fladudko.svg" alt="newsko">
+        <div class="daily_text">
+          <h2> Din Laktose-Nødplan</h2>
+          <p> Her er de 3. forlag til hvad du skal gøre, når din intolerance er aktuel.</p>
+          <button class="cta_btn" onclick="window.location.href='instruction.html'">Se mere</button>
+        </div>
+
+      </article>
+      <article class="daily_card">
+        <img src="Wyldchild.webp" alt="newp">
+        <div class="daily_text">
+          <h2>Modtag nyhedsbrevet og indsend opskrifter eller råd</h2>
+          <p>“Ja tak!" send mig opskrifter, tips og laktose-alarmer
+          </p>
+          <button class="cta_btn" onclick="window.location.href='register.html'">Se mere</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="breaking">
+      <article class="news_card">
+        <h3>Symptomer – når maven går i krise</h3>
+        <p>Rumlen, oppustethed eller pludselig fart mod toilettet? Her er faresignalerne du ikke må ignorere.</p>
+        <img src="mave.svg" alt="mave">
+        <dialog id="dialog1">
+          <form method="dialog">
+            <h3>Symptomer</h3>
+            <p>Laktoseintolerance opstår, når kroppen mangler enzymet laktase, som nedbryder mælkesukker. Når laktosen
+              derfor ikke
+              fordøjes korrekt, kan den skabe uro i tarmen. Det giver typisk symptomer som oppustethed, mavesmerter,
+              kramper, luft i
+              maven, kvalme og diarré efter indtag af mejeriprodukter.</p>
+            <p> Mest sete symptomer på laktoseintolerance:
+
+              Oppustethed – maven føles stor og spændt.
+
+              Mavesmerter / kramper – ofte i underlivet.
+
+              Rumlen i maven – lyd fra tarmen.
+
+              Diarré – løs eller vandig afføring kort efter indtag.
+
+              Luft i maven / flatulens – ofte ledsaget af ubehag.
+
+              Kvalme – især hvis store mængder laktose indtages.</p>
+
+
+            <p>Andre, mindre almindelige symptomer:
+
+              Træthed efter måltid (fordi fordøjelsen er belastet)
+
+              Hovedpine
+
+              Oppustethed kan give ubehag i ryg eller bækken
+
+              Sjældent hudreaktioner eller mild svimmelhed</p>
+            <button id="close_btn">LUK</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open1">Læs mere</button>
+      </article>
+
+      <article class="news_card">
+        <h3>Når mælken slår til: Top 10 mest laktose­holdige produkter</h3>
+        <p>En guide til de mest laktoseholdige fødevarer – med tal pr. 100 g, så du ved, hvad du skal styre udenom.</p>
+        <div popover id="news_popover">
+          <h3>Top 10. Laktoseholdige produkter</h3>
+          <p>Når mælken slår til: Nogle fødevarer indeholder langt mere laktose end andre, og hvis du reagerer kraftigt,
+            er det især
+            disse, du bør holde øje med. Her er en liste over de mest laktoseholdige produkter – med typiske mængder pr.
+            100 g – så
+            du lettere kan navigere udenom ubehag.
+          <p>
+            Sødmælk ligger højt med ca. 4,8 g laktose, mens letmælk og skummetmælk typisk indeholder 4,5–5 g.
+            Yoghurt og tykmælk ligger omkring 4–4,5 g.
+            Flødeis ofte indeholder 3–4 g.
+            Creme fraiche kan variere mellem 2–3 g.
+            Hytteost og friskost også ligger omkring 2–3 g.
+            Bløde oste som mozzarella og ricotta indeholder ofte 2 g eller lidt mere.
+
+            I den tunge ende findes mælkepulver, som kan ligge helt op mod 50 g laktose
+            pr. 100 g. Jo friskere og mindre fermenteret produktet er, desto mere laktose indeholder det typisk – derfor
+            tåler mange
+            eksempelvis faste, modnede oste bedre end mælk og yoghurt.</p>
+          <button popovertarget="news_popover">Luk</button>
+        </div>
+        <button popovertarget="news_popover">Læs mere</button>
+      </article>
+
+
+      <article class="news_card">
+        <h3>De skjulte mælkebomber: Når laktosen gemmer sig</h3>
+        <p>Det er ikke kun i mælk, du finder laktose. Den gemmer sig i alt fra chips til pålæg. Ja, selv i medicin! Få
+          styr på de mest uventede fælder (som din egen detektiv), før du ender i et toiletmaraton.</p>
+        <img src="milk.svg" alt="milk" />
+
+        <dialog id="dialog3">
+          <form method="dialog">
+            <h3>Når laktosen gemmer sig</h3>
+            <p>Laktose gemmer sig ofte i produkter, man ikke forbinder med mælk. Mange varer bruger valle, mælkepulver
+              eller laktose
+              som fyld- eller smagsstof. Hold især øje med:
+
+              Skjulte kilder til laktose:
+
+              Chips med ostesmag eller krydderblandinger
+
+              Pålæg som skinke- og kalkunruller
+
+              Kager, toastbrød og bagværk
+
+              Dressinger, dips og saucer
+
+              Færdigretter og suppepulver
+
+              Proteinbarer og nogle müsliprodukter
+
+              Krydderiblandinger
+
+              Medicin og vitamintabletter (ofte laktose som bindemiddel)
+
+              “Tjek varedeklarationen for mælkepulver, valle og laktose – så undgår du de skjulte mælkebomber.</p>
+            <button id="close_btn">LUK</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open3">Læs mere</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/dialog.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+
+</html>

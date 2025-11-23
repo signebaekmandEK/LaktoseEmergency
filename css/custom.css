@@ -1,0 +1,147 @@
+:root {
+  color-scheme: light;
+  --color-brand: light-dark(#fffae2, #2d2d2d);
+  --color-text: light-dark(#2d2d2d, #e8e4de);
+  --color-bg: light-dark(#fffae2, #2d2d2d);
+
+  color: var(--color-text);
+  background-color: var(--color-bg);
+
+  /* Background */
+  --img-bg: url(../cow.webp); /* page background /*
+
+  /* Header */
+  --color-head-left: #2a2828;
+  --color-head-right: #fff4c8; /* Light mode */
+
+  /*menu*/
+  --color-menu-bg: light-dark(#fffae2, #2a2828);
+  --color-menu-text: light-dark(#2a2828, #e8e4de);
+  /*MENU ACTIVEHOOVER*/
+  --color-hoover-bg: light-dark(#3a3a3a, #fffae2);
+  --color-hoover-text: light-dark(#fffae2, #2a2828);
+
+  /* Logotype */
+  --color-logotype-bg: #fff4c8;
+  --color-text-logotype: #fff4c8;
+  --font-logotype-size: 1rem;
+
+  /* Links */
+  --color-link-bg: light-dark(#3a3a3a, #fffae2);
+  --color-link-hover: light-dark(#3a3a3a, #fffae2); /* used */
+  --color-link-active: #99958f; /* used */
+  --border-radius-links: 1px;
+
+  /* Headlines og rubrik */
+  --font-h1-size: 1rem;
+  --font-sub1-size: 1rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+  --color-headline-bg: light-dark(#c9484a, #d9d9d9);
+  --color-heading: light-dark(#f5f5f5, #2d2d2d);
+  --color-sub: light-dark(#feb5a4, #c9484a);
+  /*
+  --color-headline-text-page: light-dark(#f5f5f5, #0000);
+  */
+
+  /* Tekst */
+  --color-text: #000;
+  --color-text-inverted: #cdccc4;
+  --color-text-h3: light-dark(#2d2d2d, #ffb2b2f1);
+  --color-text-h3-bg: light-dark(#f8e7a3, #2d2d2d);
+
+  /*  Marginer */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  /* Cards */
+  --color-card-bg: light-dark(#fff4c8, #5a5b5e);
+  --color-cta-card-bg: light-dark(#5a5b5e, #f5f5f5);
+  --color-cta-card-text: light-dark(#e8e4de, #2d2d2d);
+  --cards-popover-bg: light-dark(#e8e4de, #5a5b5e);
+
+  /* news-cards */
+  --color-news-bg: light-dark(#ffb2b2f1, #d9d9d9);
+  --color-news-bg-inverted: light-dark(#e8e4de, #ffb2b2f1);
+  --color-cta-newscard-bg: light-dark(#fffae2, #5a5b5e);
+  --color-cta-newscard-bg-inverted: light-dark(#fffae2, #5a5b5e);
+  --color-news-card-button: light-dark(#f7c9c9, #e8e4de);
+  --color-news-card-button-text-border: light-dark(#2a2828, #e8e4de);
+  --dialog-card-bg: light-dark(#fffae2, #ffb2b2f1);
+  --color-text-dialog: #5a5b5e;
+
+  /* Fonts */
+  --font-family-sans: ui-sans-serif;
+  /* --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: light-dark(#fff4c8, #3a3a3a);
+  --color-info-border: light-dark(#fff4c8, rgb(54, 54, 54));
+  --color-info-p: light-dark(#2d2d2d, #ffb2b2);
+  --color-infobox-1-bg: #e8e4de;
+  --color-infobox-2-bg: light-dark(#fffae2, #d9d9d9);
+
+  /*forms*/
+  --color-h2-bg: light-dark(#fffae2, #d9d9d9);
+}
+
+html.dark {
+  color-scheme: dark;
+  --color-head-right: #3a3a3a; /* Dark mode */
+}
+
+h1 {
+  color: var(--color-heading);
+}
+
+.toggle {
+  width: 50px;
+  height: 28px;
+  background: #ccc;
+  border-radius: 28px;
+  border: none;
+  position: relative;
+  transition: 0.3s;
+  padding: 0;
+}
+
+.toggle::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+  transition: transform 0.3s;
+}
+
+/* Når togglen er aktiv */
+.toggle.active {
+  background: #fdc9f7;
+}
+
+.toggle.active::before {
+  transform: translateX(22px);
+}
+
+.cta_btn:hover {
+  background-color: light-dark(#fffae2, #3a3a3a);
+  color: light-dark(#2a2828, #fffae2); /* farve når musen er over */
+}

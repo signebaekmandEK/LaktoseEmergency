@@ -1,0 +1,28 @@
+/***
+img {
+  max-width: 100%;
+}
+***/
+img .logo {
+  width: 100px;
+  height: 100px;
+}
+header,
+main,
+footer {
+  padding: 1.5rem;
+}
+
+header,
+footer {
+  background: linear-gradient(to right, var(--color-head-left) 50%, var(--color-head-right) 50%);
+}
+
+nav a,
+footer p {
+  color: #ffff;
+}
+
+form {
+  margin-bottom: 2rem;
+}

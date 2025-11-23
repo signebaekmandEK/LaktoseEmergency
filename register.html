@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/infographic.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <img src="logoalarm.svg" alt="logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <li><button id="toggle-btn" class="toggle"></button></li>
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indsend</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Tilmeld dig vores laktose-alarm</h1>
+
+    <section id="form-section">
+      <article id="form-info">
+        <h2>Få opskrifter, råd og nyheder – direkte i din indbakke</h2>
+        <p>Læs med når mælken slår til: Vi sender dig en gang imellem opdateringer om alt fra sjove og simple opskrifter
+          til viden
+          om Laktoseintolerance, nye tiltag og dine bedste læser-råd. Vil du også dele dine opskrifter og erfaringer? Så
+          hop med
+          på holdet.</p>
+      </article>
+
+      <form id="webform">
+        <div class="form-block-container">
+          <legend>Kontaktoplysninger</legend>
+          <fieldset id="kontaktoplysninger">
+            <div class="formgroup">
+              <label for="name">Navn
+                <label class="instruktion">Fulde navn</label>
+              </label>
+              <input id="name" type="text" name="name" required />
+            </div>
+
+            <div class="formgroup">
+              <label for="email">Emailadresse
+                <label class="instruktion">Skal indeholde et @ tegn</label>
+              </label>
+              <input id="email" type="email" name="email" required />
+              <span class="fejlmeddelelse"></span>
+            </div>
+          </fieldset>
+        </div>
+
+
+        <div class="form-block-container">
+          <legend>Indsend råd og opskrifter som du gerne vil dele med andre laktiseintolerante</legend>
+          <fieldset id="Indsend råd og opskrifter">
+            <div class="formgroup">
+              <label for="raad">Gode råd</label>
+              <label class="instruktion">Her kan du dele gode råd. Eksempelvis hvad man skal være opmærksom på eller
+                erstatsningsforslag til en ingrediensliste:
+                kan du dele dem her:</label>
+              <textarea id="raad" name="raad"></textarea>
+            </div>
+
+            <div class="formgroup">
+              <label for="opskrift">Opskrifter</label>
+              <label class="instruktion">Har du lyst til at dele dine opskrifter, så beskriv dem her:
+              </label>
+              <textarea id="opskrift" name="opskrift"></textarea>
+              <label for="fil">Vedhæft fil
+                <input id="fil" type="file" name="fil" />
+              </label>
+            </div>
+          </fieldset>
+        </div>
+
+
+
+        <div class="form-flex-container">
+          <div class="formgroup">
+            <span>
+              <label>
+                <input id="Nyhedsbrev" type="checkbox" name="nyhedsbrev" />
+                Ja tak til nyhedsbrevet
+              </label>
+            </span>
+
+            <span>
+              <label>
+                <input id="erklærer" type="checkbox" name="erklærer" />
+                Jeg erklærer tro og love..
+              </label>
+            </span>
+          </div>
+          <button id="submit_btn" type="submit">Tilmeld og send</button>
+      </form>
+    </section>
+
+
+    <section id="form-summary">
+      <h2>Summary</h2>
+      <article>
+        <p class="placeholder">Opsummering</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+
+</html>
